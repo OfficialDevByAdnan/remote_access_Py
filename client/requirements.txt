@@ -1,0 +1,4 @@
+Pillow
+requests
+python-socketio
+python-dotenv
