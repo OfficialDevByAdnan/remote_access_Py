@@ -31,10 +31,6 @@ class Config:
             f"PWD={cls.SQL_PASSWORD};"
         )
     
-    # API Keys
-    API_KEYS = [
-        os.getenv('API_KEY_1', '9fK$2LmP@8xQXvR4tZ6aN$13'),
-        os.getenv('API_KEY_2', 'H7k!29Pz$QaT8mLx@R5vY13')
-    ]
+
 
 config = Config()
